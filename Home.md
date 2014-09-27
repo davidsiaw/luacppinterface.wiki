@@ -12,3 +12,15 @@ If you satisfy any one the following conditions to any extent, neither library n
 - You do not like Lua
 - You do not like programming
 - You want to make an MMO
+
+#Tutorials
+- [Getting Started](https://github.com/davidsiaw/luacppinterface/wiki/Getting-Started)
+
+#API Reference
+- [Primitive Types](https://github.com/davidsiaw/luacppinterface/wiki/Primitive-Types)
+
+#Comparisons
+
+These are similar libraries to mine. I just like to keep up to address my own lib's inadequacies.
+
+- [Comparison to Selene](https://github.com/davidsiaw/luacppinterface/wiki/Comparison-to-Selene)
