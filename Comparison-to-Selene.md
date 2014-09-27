@@ -1,5 +1,7 @@
 [https://github.com/jeremyong/Selene](https://github.com/jeremyong/Selene)
 
+This is a comparison to Jeremy's Selene project, which has similar goals and uses similar techniques. This is just meant to be a distilled comparison and not a bash. If there are any inaccuracies please let me know.
+
 - Selene uses namespaces. Mine doesn't. It might be a little irritating to some people.
 - Selene is header-only. Mine is not. This might also irritate some people.
 - Selene has more syntactic sugar. If you want to see more syntax in my library please create an issue on my project page.
