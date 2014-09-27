@@ -58,7 +58,7 @@ easy peasy lemon squeezy.
 
 If you can get the simplest program to work:
 
-```
+```c++
 #include <luacppinterface.h>
 
 int main()
