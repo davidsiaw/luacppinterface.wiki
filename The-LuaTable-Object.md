@@ -17,7 +17,6 @@ int main()
   int width = lua.GetGlobalEnvironment.Get<int>("width");    // get the width
   int height = lua.GetGlobalEnvironment.Get<int>("height");  // get the height
   std::string windowTitle = lua.GetGlobalEnvironment.Get<std::string>("windowTitle");
-  std::cout << result << std::endl;
 
   return 0;
 }
