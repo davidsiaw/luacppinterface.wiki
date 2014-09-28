@@ -141,3 +141,7 @@ void printAllKeys(LuaTable table)
 ```
 
 Remember, only string and integer keys.
+
+Now that we know a lot about the LuaTable object, we realize that functions with no side effects are actually generalizations of a key-value table. Next we should take a look at Lua functions and how to use LuaCppInterface's very powerful template system to make, interact with, provide functions to and get functions from a Lua script.
+
+Next: The LuaFunction object
