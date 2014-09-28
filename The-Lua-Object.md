@@ -93,9 +93,42 @@ Lua lua;
 lua.RunScript("print ('hello moon')");
 ```
 
+Funny thing is, nothing happens. You compile the above program, run it, and nothing gets printed.
+
+Weird.
+
+It turns out RunScript returns a string. This string gives you information about what happened to the run. Let us modify our program a bit.
+
+```c++
+Lua lua;
+std::string result = lua.RunScript("print ('hello moon')");
+std::cout << result << std::endl;
+```
+
+All of a sudden, we see it! The script had an error! You should get this error too.
+
+```
+resultError: [string "print ('hello moon')"]:1: attempt to call global 'print' (a nil value)
+```
+
+What? no `print`? How do we write to the console then? Do we have to write all the functions ourselves?
+
+The answer is no.
+
+Lua comes with a set of [standard libraries](http://www.lua.org/manual/5.2/manual.html#6) that you can use to debug your code. The Lua context is basically really empty so you decide whatever you want to put in it. So if you want to you can load the standard libraries like this:
+
+```c++
+Lua lua;
+lua.LoadStandardLibraries();
+std::string result = lua.RunScript("print ('hello moon')");
+std::cout << result << std::endl;
+```
+
+Notice that the result now returns "No errors".
+
 ##Running a script from a file
 
-LuaCppInterface doesn't do file loading. That's your job. You just give it strings to run. But if you want to run a script from a file, here's how
+Now, so far we have only been running strings. If you have some more complex code, its better to put it in a Lua file. The thing is, LuaCppInterface doesn't do file loading. That's your job. You just give it strings to run. But if you want to run a script from a file, here's how:
 
 ```c++
 #include <fstream>
@@ -107,7 +140,9 @@ int main()
   std::ifstream file("hello.lua");
   std::string script((std::istreambuf_iterator<char>(file)), std::istreambuf_iterator<char>());
   Lua lua;
-  lua.RunScript(script);
+  lua.LoadStandardLibraries();
+  std::string result = lua.RunScript(script);
+  std::cout << result << std::endl;
 
   return 0;
 }
