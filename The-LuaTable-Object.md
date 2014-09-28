@@ -83,7 +83,7 @@ Notice also that you can pass the LuaTable around just like that. Passing it aro
 
 Yes, I said the Lua state. Even if you destroy your Lua state, even if you delete it, all Lua objects that originate from this Lua state will keep the Lua state alive until everyone is dead. If you want to know more have a look at the documentation about [the LuaReference Object](https://github.com/davidsiaw/luacppinterface/wiki/The-LuaReference-Object)
 
-#Creating LuaTable
+#Creating a LuaTable
 
 So how do you create a new LuaTable?
 
@@ -108,3 +108,36 @@ is equivalent to
 ```lua
 aNewTable = {}
 ```
+
+#Getting The Value Type
+
+You can use this function to find the type of the value at a particular key. This is useful if you aren't sure whether its a string or not. Using this, you can also find out if a key exists or not.
+
+```c++
+LuaType::Value type = table.GetTypeOfValueAt("name");
+```
+
+The return value of `GetTypeOfValueAt()` is one of the [enums described in LuaType.h](https://github.com/davidsiaw/luacppinterface/blob/master/LuaCppInterface/luatype.h)
+
+If you get LuaType::None, it means the member is not set.
+
+#Iterating through the fields
+
+Alright, so now someone gives you a lua array (we know lua arrays are just lua tables with fields keyed on a number which is their index), or a lua table, and we need to go through each of the things in the array. Here's how:
+
+```c++
+void printAllKeys(LuaTable table)
+{
+  table.ForAllStringKeys([](std::string name, LuaType::Value valueType)
+  {
+    std::cout << name << std::endl;
+  }
+
+  table.ForAllIntegerKeys([](int index, LuaType::Value valueType)
+  {
+    std::cout << index << std::endl;
+  }
+}
+```
+
+Remember, only string and integer keys.
