@@ -78,6 +78,8 @@ int main()
 
 #Stuff you can do
 
+##Hello world
+
 Of course, just having a context is like, useless. You need to be able to do more. More importantly, you need to be able to use a Lua Script! Let's say we have a simple Lua script:
 
 ```lua
@@ -89,4 +91,24 @@ How do we run this?
 ```c++
 Lua lua;
 lua.RunScript("print ('hello moon')");
+```
+
+##Running a script from a file
+
+LuaCppInterface doesn't do file loading. That's your job. You just give it strings to run. But if you want to run a script from a file, here's how
+
+```c++
+#include <fstream>
+#include <streambuf>
+#include <luacppinterface.h>
+
+int main()
+{
+  std::ifstream file("hello.lua");
+  std::string script((std::istreambuf_iterator<char>(file)), std::istreambuf_iterator<char>());
+  Lua lua;
+  lua.RunScript(script);
+
+  return 0;
+}
 ```
