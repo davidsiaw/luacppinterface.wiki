@@ -70,3 +70,5 @@ int main()
 ```
 
 Then you can move on to the next step!
+
+Next: [The Lua Object](https://github.com/davidsiaw/luacppinterface/wiki/The-Lua-Object)
