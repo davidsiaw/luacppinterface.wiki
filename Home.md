@@ -20,6 +20,9 @@ If you satisfy any one the following conditions to any extent, neither library n
 - [The LuaFunction Object](https://github.com/davidsiaw/luacppinterface/wiki/The-LuaFunction-Object)
 - [The LuaCoroutine Object](https://github.com/davidsiaw/luacppinterface/wiki/The-LuaCoroutine-Object)
 
+#Going Deeper
+- [The LuaReference Object](https://github.com/davidsiaw/luacppinterface/wiki/The-LuaReference-Object)
+
 #API Reference
 - [Primitive Types](https://github.com/davidsiaw/luacppinterface/wiki/Primitive-Types)
 
