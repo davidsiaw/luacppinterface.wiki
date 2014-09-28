@@ -55,7 +55,7 @@ end] = "coolness"
 
 sure you can do it, BUT IT MAKES NO SENSE AT ALL! WHY THE HELL DO YOU WANT TO DO THAT TO YOURSELF!?
 
-Hence, only int and string can be used as keys in C++ and NOTHING ELSE.
+Hence, only int and string can be used as keys in C++ and NOTHING ELSE. You are of course, free to do whatever you want in Lua.
 
 ##BUT
 
