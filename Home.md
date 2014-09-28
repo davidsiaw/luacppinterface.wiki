@@ -16,6 +16,9 @@ If you satisfy any one the following conditions to any extent, neither library n
 #Tutorials
 - [Getting Started](https://github.com/davidsiaw/luacppinterface/wiki/Getting-Started)
 - [The Lua Object](https://github.com/davidsiaw/luacppinterface/wiki/The-Lua-Object)
+- [The LuaTable Object](https://github.com/davidsiaw/luacppinterface/wiki/The-LuaTable-Object)
+- [The LuaFunction Object](https://github.com/davidsiaw/luacppinterface/wiki/The-LuaFunction-Object)
+- [The LuaCoroutine Object](https://github.com/davidsiaw/luacppinterface/wiki/The-LuaCoroutine-Object)
 
 #API Reference
 - [Primitive Types](https://github.com/davidsiaw/luacppinterface/wiki/Primitive-Types)
