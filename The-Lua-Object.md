@@ -147,3 +147,7 @@ int main()
   return 0;
 }
 ```
+
+All is well and good. We can now load a file and run the Lua script! This is great. But how is this useful? First of all, let us have a look at a very basic use-case of a Lua script: a Configuration File. In order to be able to use a script as a Configuration File, we must first of all understand the [Global Environment](https://github.com/davidsiaw/luacppinterface/wiki/The-Global-Environment).
+
+Next: [The Global Environment](https://github.com/davidsiaw/luacppinterface/wiki/The-Global-Environment)
