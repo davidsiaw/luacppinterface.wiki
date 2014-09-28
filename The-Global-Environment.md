@@ -1,4 +1,4 @@
-One of the uses of a Lua script is as a configuration file. What this means is in your file, you declare a bunch of variables that your program will expect to be able to read. A configuration file might look like this:
+One of the uses of a Lua script is as a configuration file. What this means is in your Lua script, you declare a bunch of variables that your program will expect to be able to read. A configuration file might look like this:
 
 ```lua
 -- config.lua
