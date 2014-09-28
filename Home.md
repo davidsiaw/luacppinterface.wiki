@@ -31,7 +31,7 @@ These are similar libraries to mine. I just like to keep up to address my own li
 
 
 #Notice
-If you satisfy any one the following conditions to any extent, neither library nor these documents will help you:
+If you satisfy any one the following conditions to any extent, neither this library nor these documents will help you:
 - You do not know how to program in C++
 - You only know how to program a little in C++
 - You do not know how to program in Lua
