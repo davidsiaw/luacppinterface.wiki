@@ -44,6 +44,6 @@ If you remember your Lua well, variables declared without the keyword "local" ar
 
 So what's really going on here? What is this magical object that the `GetGlobalEnvironment()` method returns? Well, if you remember how Lua works, `GetGlobalEnvironment()`, like the `__G` variable returns a table in the form of a LuaTable C++ object. This LuaTable is the class that has the `Get<T>` methods that we use to extract the values from each of the variables.
 
-This then brings us to the more central topic of the LuaTable object, arguably the most important object in Lua.
+This then brings us to the more central topic of [the LuaTable object](https://github.com/davidsiaw/luacppinterface/wiki/The-LuaTable-Object), arguably the most important object in Lua.
 
-Next: The LuaTable Object
+Next: [The LuaTable Object](https://github.com/davidsiaw/luacppinterface/wiki/The-LuaTable-Object)
