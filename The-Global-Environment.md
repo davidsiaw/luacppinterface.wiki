@@ -15,7 +15,7 @@ This is probably a small configuration file for your game. In order to get the v
 lua.GetGlobalEnvironment();
 ```
 
-In order
+By calling this method `GetGlobalEnvironment()`, we will be given an object that will give us access to all global variables. How do we use this in the context of a C++ program? Have a look at the program below:
 
 ```c++
 #include <fstream>
