@@ -45,4 +45,4 @@ This is very useful for co-operative multitasking. It can also be used in handli
 
 One last thing we need in Lua is the ability to pass around our own objects. This is extremely important because most objects are non-trivial in nature, and sometimes a LuaTable just doesn't cut it. We need more bite than that. This is where the LuaUserdata object comes in.
 
-Next: The LuaUserdata Object
+Next: [The LuaUserdata Object](https://github.com/davidsiaw/luacppinterface/wiki/The-LuaUserdata-Object)
