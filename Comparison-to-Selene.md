@@ -12,7 +12,7 @@ This is a comparison to Jeremy's Selene project, which has similar goals and use
 - In my library in LuaTables I only allow int and string keys on the C++ side, Selene imposes no such constraint
 
 - Selene allows you to request a function object and call it with an arbitrary number of arguments. My library forces you to declare the signature of the Lua function before you can call it from C++
-- Selene allows function calls with type parameters that can be one of int, lua_Number, std::string, bool, or unsigned int. I support more types. https://github.com/davidsiaw/luacppinterface#primitivetypes
+- Selene allows function calls with type parameters that can be one of int, lua_Number, std::string, const char *, bool, unsigned int, or pointer or reference to arbitrary types. I support more types. https://github.com/davidsiaw/luacppinterface#primitivetypes
 - My library supports co-routines and facilitates use of special use-case of co-routines that I found quite useful in the form of *yielding functions defined in C++*. Selene does not
 - You can pass coroutines, functions, user data, tables and primitive types freely between Lua and C++.
 - My library has a clear policy on the lifetime of objects. All allocations via my library is handled by the Lua garbage collector. LuaUserdata owns the objects you give it, whereas pointers you give to Lua do not.
