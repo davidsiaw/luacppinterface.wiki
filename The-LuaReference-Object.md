@@ -1,3 +1,3 @@
-The LuaReference object is the object that LuaTable, LuaCoroutine, LuaFunction<SIGNATURE> and LuaUserdata inherit from. It is the basis of LuaCppInterface's reference objects. The LuaReference object carries with it the lua_State* of the Lua object that created it. Therefore, as long as a LuaReference to a Lua object lives, the context will **NEVER DIE**
+The LuaReference object is the object that `LuaTable`, `LuaCoroutine`, `LuaFunction<SIGNATURE>` and `LuaUserdata` inherit from. It is the basis of LuaCppInterface's reference objects. The LuaReference object carries with it the `lua_State*` of the Lua object that created it. Therefore, as long as a LuaReference to a Lua object lives, the context will **NEVER DIE**.
 
--- todo -- more
+This is a double-edged sword. It means that you will never have to worry about your Lua state dying under you, but it also means that if you wish to unload a Lua script completely, you have to ensure that all your Lua objects are out of scope.
