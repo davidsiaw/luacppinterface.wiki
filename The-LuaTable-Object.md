@@ -14,12 +14,14 @@ int main()
   std::ifstream file("config.lua");
   std::string script((std::istreambuf_iterator<char>(file)), std::istreambuf_iterator<char>());
   Lua lua;
-  int width = lua.GetGlobalEnvironment.Get<int>("width");    // get the width
-  int height = lua.GetGlobalEnvironment.Get<int>("height");  // get the height
-  std::string windowTitle = lua.GetGlobalEnvironment.Get<std::string>("windowTitle");
+  lua.RunScript(script);
+  int width = lua.GetGlobalEnvironment().Get<int>("width");    // get the width
+  int height = lua.GetGlobalEnvironment().Get<int>("height");  // get the height
+  std::string windowTitle = lua.GetGlobalEnvironment().Get<std::string>("windowTitle");
 
-  return 0;
+  return width != 640 || height != 480 || windowTitle.compare("Lua Rocks");
 }
+
 ```
 
 The `lua.GetGlobalEnvironment()` call returns a `LuaTable` object. In Lua there are two tables that always have to exist. The Global Table and the Registry Table. Metatables also exist for all Lua objects, even integers and strings.
